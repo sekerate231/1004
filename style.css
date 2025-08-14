@@ -1,0 +1,75 @@
+body {
+    background: rgba(205, 93, 93, 1);
+
+}
+
+h1 {
+    text-align: center;
+    color: yellow;
+
+}
+
+span {
+    color: white;
+    font-weight: 400;
+}
+
+.qator1 {
+    display: flex;
+    gap: 92px;
+    justify-content: center;
+}
+
+.div1 {
+    font-size: x-large;
+}
+
+.qator2 {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.div5 img {
+    width: 400px;
+    height: 140px;
+}
+
+.div6 img {
+    width: 400px;
+    height: 140px;
+}
+
+.div7 img {
+    width: 400px;
+    height: 140px;
+}
+
+h3 {
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+
+.div5 {
+    background-color: black;
+}
+
+.div6 {
+    background-color: black;
+}
+
+.div7 {
+    background-color: black;
+
+}
+.div8{
+    background-color: black;
+}
+.div9{
+    background-color: black;
+}
+.div10{
+    background-color: black;
+}
